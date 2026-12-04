@@ -35,10 +35,10 @@ improve the quality of your work.
 ## Quick start
 
 ```bash
-claude plugin marketplace add <github-user>/skill-router
+claude plugin marketplace add conzxo/skill-router
 ```
 ```bash
-claude plugin install skill-router@skill-router --scope user
+claude plugin install conzxo@skill-router --scope user
 ```
 
 Start a new session. You'll see the routing card load, and Claude will reach for the right skills on its own. Node.js is

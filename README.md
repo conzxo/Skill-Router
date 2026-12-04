@@ -12,8 +12,10 @@
   Install as many skills as you like. Claude uses the ones that fit.
 </p>
 
-[![MIT license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-![Dependencies](https://img.shields.io/badge/dependencies-none-1B3C9A")
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/dependencies-none-1B3C9A" alt="Dependencies: none">
+</p>
 
 <p align="center">
   <a href="#quick-start"><b>Quick start</b></a> ·
@@ -32,11 +34,16 @@ improve the quality of your work.
 ## Quick start
 
 ```bash
-claude plugin marketplace add conzxo/skill-router
+npx github:conzxo/Skill-Router
 ```
+
+That runs one Claude Code command for you, and shows it first. To run it yourself instead:
+
 ```bash
-claude plugin install conzxo@skill-router --scope user
+claude plugin install skill-router --marketplace conzxo/Skill-Router --scope user
 ```
+
+To remove it: `npx github:conzxo/Skill-Router --uninstall`.
 
 Start a new session. You'll see the routing card load, and Claude will reach for the right skills on its own. Node.js is
 needed; there's nothing else to install.

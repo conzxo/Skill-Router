@@ -1,0 +1,11 @@
+{
+  "name": "@conzxo/skill-router",
+  "version": "1.0.0",
+  "description": "Installs the Skill Router plugin for Claude Code: picks the right few skills for each task.",
+  "license": "MIT",
+  "repository": "github:conzxo/Skill-Router",
+  "bin": { "skill-router": "bin/install.mjs" },
+  "files": ["bin/install.mjs"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test 'tests/*.test.mjs'" }
+}

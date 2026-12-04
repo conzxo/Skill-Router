@@ -13,7 +13,7 @@
 </p>
 
 [![MIT license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Dependencies](https://img.shields.io/badge/dependencies-none-1B3C9A")
+[Dependencies](https://img.shields.io/badge/dependencies-none-1B3C9A")
 
 <p align="center">
   <a href="#quick-start"><b>Quick start</b></a> ·

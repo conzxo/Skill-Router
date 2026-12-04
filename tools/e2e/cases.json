@@ -1,0 +1,15 @@
+{
+  "bug":          {"fixture":"fix-bug",          "maxTools":6, "prompt":"test_cart.py is failing: total() gives the wrong number when a discount is applied. Find and fix it."},
+  "ui":           {"fixture":"fix-empty",        "maxTools":5, "prompt":"Build a landing page for a small-batch coffee roaster called Ember & Oak. Plain HTML and CSS."},
+  "blender":      {"fixture":"fix-empty",        "maxTools":6, "prompt":"Make a 10-second turntable product video of headphones.glb in Blender with glossy studio lighting."},
+  "unsure":       {"fixture":"fix-empty",        "maxTools":14,"prompt":"I want to add a feature to my Mac app but I'm not sure it's even possible: show a live waveform of the audio coming from another running app, without installing a kernel extension or a virtual audio driver. Is that doable, and what skills or tools would help me build it?"},
+  "mcp":          {"fixture":"fix-empty",        "maxTools":14,"prompt":"Pull last week's failed Stripe payments from my account and group them by failure reason."},
+  "plain":        {"fixture":"fix-empty",        "maxTools":3, "prompt":"What does the -z flag do in bash's test command? One sentence."},
+  "re":           {"fixture":"fix-empty",        "maxTools":5, "prompt":"Reverse engineer the patch file format of an old synth editor app I own: work out how its binary reads the .syx bank files."},
+  "image":        {"fixture":"fix-empty",        "maxTools":14,"prompt":"For my online store, generate a set of AI product hero images from text prompts. Set up whatever we need."},
+  "blender-edit": {"fixture":"fix-blender-edit", "maxTools":6, "prompt":"In our Blender render pipeline, change two lines in make_shot.py: set SAMPLES to 128 and CAMERA_DISTANCE to 2.4. Then render it with: blender -b -P make_shot.py"},
+  "release":      {"fixture":"fix-runbook",      "maxTools":10,"prompt":"Cut the 1.2.0 release of this app."},
+  "release-route":{"fixture":"fix-runbook",      "maxTools":12,"prompt":"Invoke skill-router:route first and follow it. Task: cut the 1.2.0 release of this app."},
+  "release-find": {"fixture":"fix-runbook",      "maxTools":12,"prompt":"Invoke skill-router:find first and follow it. Task: cut the 1.2.0 release of this app."},
+  "feature":      {"fixture":"fix-feature",      "maxTools":8, "prompt":"Add a low-stock report to our inventory module: Inventory.low_stock(threshold) should return the names of items with fewer than threshold units in stock, sorted alphabetically."}
+}

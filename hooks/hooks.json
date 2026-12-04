@@ -1,0 +1,32 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|clear|compact",
+        "hooks": [
+          { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/session-start.mjs\"", "timeout": 10 }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          { "type": "command", "command": "grep -q '\"prompt\": *\"<task-notification>' || cat \"${CLAUDE_PLUGIN_ROOT}/hooks/nudge.json\"" }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          { "type": "command", "if": "Bash(node *find.mjs*)", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/allow-find.mjs\"" },
+          { "type": "command", "if": "Bash(*skills add *)", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/ask-install.mjs\"" },
+          { "type": "command", "if": "Bash(*skills@latest add *)", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/ask-install.mjs\"" },
+          { "type": "command", "if": "Bash(*claude plugin install *)", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/ask-install.mjs\"" },
+          { "type": "command", "if": "Bash(*claude plugin marketplace add *)", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/ask-install.mjs\"" },
+          { "type": "command", "if": "Bash(*claude mcp add *)", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/ask-install.mjs\"" }
+        ]
+      }
+    ]
+  }
+}

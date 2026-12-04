@@ -1,0 +1,1424 @@
+{
+  "card": {
+    "intro": "The user's routing rule: before acting on a task, invoke the skills its line names with the Skill tool (3 at most, in order). Skip the others, even if another rule says to load every skill that might apply. Re-pick when the task type changes. Small questions need none."
+  },
+  "routes": [
+    {
+      "id": "bug",
+      "title": "Bugs and debugging",
+      "card": true,
+      "when": "bug, crash, failing test",
+      "use": [
+        "superpowers:systematic-debugging",
+        "andrej-karpathy-skills:karpathy-guidelines",
+        "superpowers:verification-before-completion"
+      ],
+      "alt": [
+        {
+          "when": "hard to reproduce or slow",
+          "skill": "mattpocock-skills:diagnosing-bugs",
+          "how": "instead of the first"
+        }
+      ],
+      "more": [
+        "spartan:debug",
+        "claude-mem:what-the",
+        "claude-council:local-council-execution"
+      ],
+      "search": [
+        "debugging",
+        "error tracking",
+        "sentry",
+        "profiler"
+      ]
+    },
+    {
+      "id": "code",
+      "title": "Writing and changing code",
+      "card": true,
+      "when": "write or change code",
+      "use": [
+        "andrej-karpathy-skills:karpathy-guidelines",
+        "superpowers:test-driven-development"
+      ],
+      "alt": [
+        {
+          "when": "behavior unclear",
+          "skill": "superpowers:brainstorming",
+          "how": "first"
+        },
+        {
+          "when": "several steps",
+          "skill": "superpowers:writing-plans",
+          "how": "first"
+        }
+      ],
+      "more": [
+        "superpowers:executing-plans",
+        "superpowers:subagent-driven-development",
+        "superpowers:dispatching-parallel-agents",
+        "superpowers:using-git-worktrees",
+        "superpowers:finishing-a-development-branch",
+        "mattpocock-skills:tdd",
+        "mattpocock-skills:prototype",
+        "claude-mem:make-plan",
+        "claude-mem:do",
+        "rampstack-skills:dispatch-authoring",
+        "spartan:build",
+        "spartan:spec",
+        "spartan:plan",
+        "spartan:epic",
+        "spartan:brownfield",
+        "spartan:init-project",
+        "spartan:init-rules",
+        "spartan:lint-rules",
+        "spartan:scan-rules",
+        "spartan:careful",
+        "spartan:freeze",
+        "spartan:unfreeze",
+        "spartan:guard",
+        "spartan:commit-message",
+        "spartan:commit-message-with-codex",
+        "spartan:contribute",
+        "spartan:update",
+        "spartan:sessions"
+      ],
+      "search": [
+        "code generation",
+        "language server",
+        "framework docs"
+      ]
+    },
+    {
+      "id": "code-design",
+      "title": "Code design and refactoring",
+      "card": true,
+      "when": "code design, refactor",
+      "use": [
+        "mattpocock-skills:codebase-design"
+      ],
+      "more": [
+        "mattpocock-skills:domain-modeling",
+        "mattpocock-skills:grilling",
+        "request-refactor-plan",
+        "simplify",
+        "claude-mem:learn-codebase",
+        "claude-mem:pathfinder",
+        "spartan:onboard",
+        "spartan:think"
+      ],
+      "search": [
+        "architecture",
+        "refactoring",
+        "code quality"
+      ]
+    },
+    {
+      "id": "review",
+      "title": "Code review and shipping",
+      "card": true,
+      "when": "code review",
+      "use": [
+        "mattpocock-skills:code-review"
+      ],
+      "more": [
+        "code-review",
+        "superpowers:requesting-code-review",
+        "superpowers:receiving-code-review",
+        "rampstack-skills:code-review-web",
+        "spartan:review",
+        "spartan:fe-review",
+        "spartan:gate-review",
+        "spartan:pr-ready",
+        "spartan:ship-pr",
+        "spartan:ship-pr-codex",
+        "spartan:codex",
+        "claude-mem:babysit",
+        "claude-mem:standup",
+        "claude-mem:oh-my-issues",
+        "claude-mem:version-bump"
+      ],
+      "search": [
+        "code review",
+        "pull request"
+      ]
+    },
+    {
+      "id": "git",
+      "title": "Git",
+      "card": true,
+      "when": "writing a pull request",
+      "use": [
+        "mattpocock-skills:pr"
+      ],
+      "more": [
+        "git-guardrails-claude-code"
+      ],
+      "search": [
+        "git",
+        "github"
+      ]
+    },
+    {
+      "id": "ui",
+      "title": "UI, web and frontend design",
+      "card": true,
+      "when": "UI, web, frontend",
+      "pick": [
+        {
+          "when": "public page or site",
+          "skill": "design-taste-frontend"
+        },
+        {
+          "when": "app screens, redesign, polish",
+          "skill": "impeccable:impeccable"
+        },
+        {
+          "when": "\"like X\", real references",
+          "skill": "refero-design"
+        },
+        {
+          "when": "small UI",
+          "skill": "frontend-design:frontend-design"
+        }
+      ],
+      "more": [
+        "baseline-ui",
+        "improve-ui",
+        "web-design-guidelines",
+        "emil-design-eng",
+        "design-workflow",
+        "design-intelligence",
+        "create-design-md",
+        "ui-skills-root",
+        "web-artifacts-builder",
+        "design:design-critique",
+        "design:design-handoff",
+        "design:design-system",
+        "design:ux-copy",
+        "design:accessibility-review",
+        "fixing-accessibility",
+        "fixing-metadata",
+        "fixing-motion-performance",
+        "ui-ux-pro-max:ui-ux-pro-max",
+        "ui-ux-pro-max:design",
+        "ui-ux-pro-max:design-system",
+        "ui-ux-pro-max:ui-styling",
+        "rampstack-skills:design-standards",
+        "rampstack-skills:design-system",
+        "rampstack-skills:frontend-component-build",
+        "rampstack-skills:accessibility-audit",
+        "rampstack-skills:information-architecture",
+        "rampstack-skills:internationalization",
+        "rampstack-skills:form-strategy",
+        "rampstack-skills:multi-step-form-design",
+        "rampstack-skills:onboarding-wizard-design",
+        "rampstack-skills:quiz-and-assessment-design",
+        "rampstack-skills:scheduler-and-booking-design",
+        "rampstack-skills:chatbot-flow-design",
+        "rampstack-skills:interactive-product-tour",
+        "claude-mem:design-is",
+        "spartan:ux",
+        "spartan:figma-to-code",
+        "artifact-capabilities",
+        "artifact-diagramming",
+        "design-sync"
+      ],
+      "search": [
+        "design system",
+        "figma",
+        "ui components",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "seo",
+      "title": "SEO and AI search",
+      "card": true,
+      "when": "SEO",
+      "pick": [
+        {
+          "when": "whole site",
+          "skill": "claude-seo:seo-audit"
+        },
+        {
+          "when": "one page",
+          "skill": "superseo:page-audit"
+        },
+        {
+          "when": "write content",
+          "skill": "superseo:write-content"
+        }
+      ],
+      "more": [
+        "claude-seo:seo",
+        "claude-seo:seo-agentic",
+        "claude-seo:seo-backlinks",
+        "claude-seo:seo-cluster",
+        "claude-seo:seo-competitor-pages",
+        "claude-seo:seo-content",
+        "claude-seo:seo-content-brief",
+        "claude-seo:seo-dataforseo",
+        "claude-seo:seo-drift",
+        "claude-seo:seo-flow",
+        "claude-seo:seo-geo",
+        "claude-seo:seo-google",
+        "claude-seo:seo-hreflang",
+        "claude-seo:seo-local",
+        "claude-seo:seo-maps",
+        "claude-seo:seo-page",
+        "claude-seo:seo-plan",
+        "claude-seo:seo-programmatic",
+        "claude-seo:seo-sitemap",
+        "claude-seo:seo-sxo",
+        "claude-seo:seo-technical",
+        "superseo:content-brief",
+        "superseo:eeat-audit",
+        "superseo:expert-interview",
+        "superseo:featured-snippet-optimizer",
+        "superseo:improve-content",
+        "superseo:keyword-deep-dive",
+        "superseo:linkbuilding",
+        "superseo:semantic-gap-analysis",
+        "superseo:topic-cluster-planning",
+        "rampstack-skills:programmatic-seo",
+        "rampstack-skills:pillar-content-architecture",
+        "rampstack-skills:seo-aeo-geo",
+        "rampstack-skills:seo-audit-orchestration",
+        "rampstack-skills:seo-backlink-audit",
+        "rampstack-skills:seo-competitor",
+        "rampstack-skills:seo-content-audit",
+        "rampstack-skills:seo-content-gap-audit",
+        "rampstack-skills:seo-keyword",
+        "rampstack-skills:seo-keyword-gap-audit",
+        "rampstack-skills:seo-offpage",
+        "rampstack-skills:seo-onpage",
+        "rampstack-skills:seo-rank-tracking",
+        "rampstack-skills:seo-site-health-audit",
+        "rampstack-skills:seo-technical",
+        "rampstack-skills:seo-traffic-diagnosis",
+        "rampstack-skills:domain-strategy"
+      ],
+      "search": [
+        "seo",
+        "search console",
+        "keyword research"
+      ]
+    },
+    {
+      "id": "motion-web",
+      "title": "Web animation and browser 3D",
+      "card": true,
+      "when": "web animation or browser 3D",
+      "pick": [
+        {
+          "when": "scroll animation",
+          "skill": "core-3d-animation:gsap-scrolltrigger"
+        },
+        {
+          "when": "three.js",
+          "skill": "core-3d-animation:threejs-webgl"
+        },
+        {
+          "when": "3D in React",
+          "skill": "core-3d-animation:react-three-fiber"
+        },
+        {
+          "when": "motion in React",
+          "skill": "core-3d-animation:motion-framer"
+        }
+      ],
+      "alt": [
+        {
+          "when": "several together",
+          "skill": "meta-skills:web3d-integration-patterns"
+        }
+      ],
+      "more": [
+        "core-3d-animation:babylonjs-engine",
+        "extended-3d-scroll:aframe-webxr",
+        "extended-3d-scroll:barba-js",
+        "extended-3d-scroll:lightweight-3d-effects",
+        "extended-3d-scroll:locomotive-scroll",
+        "extended-3d-scroll:pixijs-2d",
+        "extended-3d-scroll:playcanvas-engine",
+        "animation-components:animated-component-libraries",
+        "animation-components:animejs",
+        "animation-components:lottie-animations",
+        "animation-components:react-spring-physics",
+        "animation-components:scroll-reveal-libraries",
+        "authoring-motion:rive-interactive",
+        "authoring-motion:spline-interactive",
+        "meta-skills:modern-web-design"
+      ],
+      "search": [
+        "web animation",
+        "webgl",
+        "three.js"
+      ]
+    },
+    {
+      "id": "video-3d",
+      "title": "Blender, 3D and product video",
+      "card": true,
+      "when": "Blender, 3D or product video",
+      "use": [
+        "product-polish",
+        "blender-scene-rendering"
+      ],
+      "pick": [
+        {
+          "when": "orbit",
+          "skill": "turntable"
+        },
+        {
+          "when": "seamless loop",
+          "skill": "perfect-loop"
+        },
+        {
+          "when": "push in",
+          "skill": "dolly-rotate"
+        },
+        {
+          "when": "rise up",
+          "skill": "crane-shot"
+        },
+        {
+          "when": "zoom",
+          "skill": "slow-zoom"
+        }
+      ],
+      "alt": [
+        {
+          "when": "from code",
+          "skill": "core-3d-animation:threejs-webgl",
+          "how": "instead"
+        }
+      ],
+      "note": "edit or run an existing script or pipeline: the code line; needs the Blender MCP on port 9876; else bpy headless or skill-router:find",
+      "more": [
+        "blender-toolkit",
+        "blender-modeling-modifiers",
+        "dynamic-full-loop",
+        "polyhaven-hdri-showcase",
+        "polyhaven-material-swap",
+        "polyhaven-scene-builder",
+        "polyhaven-studio-setup",
+        "polyhaven-texture-apply",
+        "image-to-3d",
+        "multi-image-to-3d",
+        "threejs-export",
+        "authoring-motion:blender-web-pipeline",
+        "authoring-motion:substance-3d-texturing",
+        "core-3d-animation:gsap-scrolltrigger",
+        "core-3d-animation:react-three-fiber",
+        "extended-3d-scroll:lightweight-3d-effects",
+        "meta-skills:web3d-integration-patterns"
+      ],
+      "search": [
+        "blender",
+        "3d rendering",
+        "video generation",
+        "text to video",
+        "remotion",
+        "ffmpeg"
+      ]
+    },
+    {
+      "id": "any-project",
+      "title": "Any other project type",
+      "card": true,
+      "when": "any other project type or narrower need (reverse engineering, trading, ecommerce, graphic design, image generation, docs, infra, backend, testing, security, marketing, ...)",
+      "use": [
+        "skill-router:route"
+      ]
+    },
+    {
+      "id": "find",
+      "title": "Finding new skills, plugins and MCP servers",
+      "card": true,
+      "when": "no skill fits, task needs a service or tool you lack, or the user is unsure a feature is possible",
+      "use": [
+        "skill-router:find"
+      ],
+      "alt": [
+        {
+          "when": "unsure it's possible",
+          "skill": "mattpocock-skills:research",
+          "how": "too"
+        }
+      ],
+      "note": "search only then; never install, the user runs the command"
+    },
+    {
+      "id": "unsure-feature",
+      "title": "A feature that may not be possible",
+      "when": "unsure a feature is possible",
+      "use": [
+        "mattpocock-skills:research"
+      ],
+      "more": [
+        "mattpocock-skills:prototype",
+        "deep-research",
+        "spartan:think",
+        "spartan:research"
+      ]
+    },
+    {
+      "id": "tokens",
+      "title": "Saving tokens",
+      "card": true,
+      "when": "saving tokens, exploring a big codebase",
+      "use": [
+        "claude-mem:smart-explore"
+      ],
+      "more": [
+        "claude-mem:mem-search",
+        "claude-mem:handoff",
+        "context-mode:ctx-doctor",
+        "context-mode:ctx-stats",
+        "doctor",
+        "spartan:context-save"
+      ],
+      "search": [
+        "token usage",
+        "context compression",
+        "prompt caching"
+      ]
+    },
+    {
+      "id": "testing",
+      "title": "Testing and QA",
+      "when": "tests, browser QA, end-to-end",
+      "use": [
+        "testing-strategies"
+      ],
+      "pick": [
+        {
+          "when": "drive a web app",
+          "skill": "webapp-testing"
+        },
+        {
+          "when": "Playwright from the terminal",
+          "skill": "playwright-cli"
+        },
+        {
+          "when": "real-browser QA",
+          "skill": "browser-qa"
+        }
+      ],
+      "more": [
+        "rampstack-skills:qa-testing",
+        "verify",
+        "run",
+        "spartan:e2e",
+        "spartan:qa",
+        "spartan:testcontainer"
+      ],
+      "search": [
+        "testing",
+        "playwright",
+        "e2e"
+      ]
+    },
+    {
+      "id": "react-next",
+      "title": "React, Next.js and React Native",
+      "when": "React, Next.js, React Native",
+      "use": [
+        "vercel-react-best-practices"
+      ],
+      "pick": [
+        {
+          "when": "component structure",
+          "skill": "vercel-composition-patterns"
+        },
+        {
+          "when": "React Native",
+          "skill": "vercel-react-native-skills"
+        },
+        {
+          "when": "speed",
+          "skill": "vercel-optimize"
+        }
+      ],
+      "more": [
+        "spartan:next-app",
+        "spartan:next-feature"
+      ],
+      "search": [
+        "react",
+        "next.js",
+        "vercel"
+      ]
+    },
+    {
+      "id": "backend",
+      "title": "Backend and APIs",
+      "when": "backend, API endpoints, Kotlin, Micronaut",
+      "use": [
+        "backend-api-design"
+      ],
+      "pick": [
+        {
+          "when": "Kotlin",
+          "skill": "kotlin-best-practices"
+        },
+        {
+          "when": "new endpoint",
+          "skill": "api-endpoint-creator"
+        }
+      ],
+      "more": [
+        "spartan:kotlin-service"
+      ],
+      "search": [
+        "backend",
+        "api",
+        "openapi"
+      ]
+    },
+    {
+      "id": "database",
+      "title": "Databases",
+      "when": "database, schema, migrations, PlanetScale",
+      "use": [
+        "database-patterns"
+      ],
+      "pick": [
+        {
+          "when": "new table",
+          "skill": "database-table-creator"
+        },
+        {
+          "when": "PlanetScale safety",
+          "skill": "planetscale-postgres-safety-review"
+        }
+      ],
+      "more": [
+        "planetscale-best-practices-matrix",
+        "planetscale-change-gates-and-approval-contract",
+        "planetscale-codebase-sqlcommenter-instrumentation",
+        "planetscale-customer-report-template",
+        "planetscale-mcp-agent-operating-model",
+        "planetscale-pscale-cli-automation",
+        "planetscale-query-insights-and-tags",
+        "planetscale-readonly-inventory",
+        "planetscale-schema-recommendations-agent-loop",
+        "planetscale-traffic-control-recommendations",
+        "planetscale-vitess-safety-review",
+        "planetscale-webhook-automation-recommendations",
+        "spartan:migration"
+      ],
+      "search": [
+        "database",
+        "postgres",
+        "supabase",
+        "sql"
+      ]
+    },
+    {
+      "id": "infra",
+      "title": "Infrastructure",
+      "when": "Terraform, AWS, infrastructure",
+      "use": [
+        "terrashark:terrashark"
+      ],
+      "pick": [
+        {
+          "when": "new service",
+          "skill": "terraform-service-scaffold"
+        },
+        {
+          "when": "new module",
+          "skill": "terraform-module-creator"
+        },
+        {
+          "when": "review",
+          "skill": "terraform-review"
+        }
+      ],
+      "more": [
+        "terraform-best-practices",
+        "spartan:tf-cost",
+        "spartan:tf-deploy",
+        "spartan:tf-drift",
+        "spartan:tf-import",
+        "spartan:tf-module",
+        "spartan:tf-plan",
+        "spartan:tf-review",
+        "spartan:tf-scaffold"
+      ],
+      "search": [
+        "terraform",
+        "aws",
+        "kubernetes",
+        "docker"
+      ]
+    },
+    {
+      "id": "security",
+      "title": "Security",
+      "when": "security review or hardening",
+      "pick": [
+        {
+          "when": "JavaScript project",
+          "skill": "js-security-audit"
+        },
+        {
+          "when": "Micronaut backend",
+          "skill": "security-checklist"
+        },
+        {
+          "when": "website",
+          "skill": "rampstack-skills:security-baseline"
+        },
+        {
+          "when": "Terraform",
+          "skill": "terraform-security-audit"
+        }
+      ],
+      "more": [
+        "spartan:js-security",
+        "spartan:tf-security"
+      ],
+      "search": [
+        "security audit",
+        "vulnerability scanning",
+        "semgrep"
+      ]
+    },
+    {
+      "id": "ops",
+      "title": "Operations and reliability",
+      "when": "alerts, incidents, deploys, monitoring",
+      "pick": [
+        {
+          "when": "an alert fired",
+          "skill": "ops-investigate-alert"
+        },
+        {
+          "when": "on-call log",
+          "skill": "ops-oncall-log"
+        },
+        {
+          "when": "incident",
+          "skill": "rampstack-skills:incident-response"
+        },
+        {
+          "when": "monitoring",
+          "skill": "rampstack-skills:monitoring-and-alerting"
+        }
+      ],
+      "more": [
+        "rampstack-skills:backup-and-disaster-recovery",
+        "rampstack-skills:launch-runbook",
+        "rampstack-skills:cost-optimization",
+        "rampstack-skills:dependency-management",
+        "rampstack-skills:performance-optimization",
+        "rampstack-skills:feature-flagging",
+        "rampstack-skills:after-action-report",
+        "spartan:ops-investigate-alert",
+        "spartan:ops-oncall-log",
+        "spartan:deploy",
+        "spartan:env-setup"
+      ],
+      "search": [
+        "monitoring",
+        "observability",
+        "datadog",
+        "sentry",
+        "grafana"
+      ]
+    },
+    {
+      "id": "ai-tooling",
+      "title": "Claude tooling: skills, MCP servers, hooks, the API",
+      "when": "writing a skill, MCP server, hook or Claude API code",
+      "pick": [
+        {
+          "when": "Claude API",
+          "skill": "claude-api"
+        },
+        {
+          "when": "MCP server",
+          "skill": "mcp-builder"
+        },
+        {
+          "when": "new skill",
+          "skill": "skill-creator"
+        },
+        {
+          "when": "testing a skill",
+          "skill": "superpowers:writing-skills"
+        },
+        {
+          "when": "plugin or hook",
+          "skill": "plugin-authoring"
+        },
+        {
+          "when": "settings",
+          "skill": "update-config"
+        }
+      ],
+      "more": [
+        "anthropic-skills:skill-creator",
+        "fewer-permission-prompts",
+        "template-skill",
+        "rampstack-skills:skill-creation-walkthrough",
+        "run-skill-generator",
+        "claude-council:council-execution",
+        "claude-council:deep-execution",
+        "claude-council:provider-integration",
+        "claude-mem:how-it-works",
+        "claude-mem:cloud-sync",
+        "anthropic-skills:import-memory",
+        "mattpocock-skills:writing-for-agents"
+      ],
+      "search": [
+        "mcp",
+        "claude api",
+        "agent sdk"
+      ]
+    },
+    {
+      "id": "audio",
+      "title": "Audio and plug-ins",
+      "when": "audio, DSP, VST, music software",
+      "use": [
+        "audio-engineering-patterns"
+      ],
+      "search": [
+        "audio",
+        "dsp",
+        "vst plugin",
+        "juce",
+        "music"
+      ]
+    },
+    {
+      "id": "ux-research",
+      "title": "UX research",
+      "when": "user research, usability, journey maps",
+      "pick": [
+        {
+          "when": "plan research",
+          "skill": "design:user-research"
+        },
+        {
+          "when": "make sense of findings",
+          "skill": "design:research-synthesis"
+        },
+        {
+          "when": "usability test",
+          "skill": "rampstack-skills:usability-testing"
+        }
+      ],
+      "more": [
+        "rampstack-skills:ux-research",
+        "rampstack-skills:journey-mapping",
+        "rampstack-skills:jtbd-framing",
+        "rampstack-skills:discovery-research-synthesis",
+        "rampstack-skills:competitor-experience-audit",
+        "rampstack-skills:user-feedback-aggregation",
+        "spartan:interview"
+      ],
+      "search": [
+        "user research",
+        "usability testing",
+        "survey"
+      ]
+    },
+    {
+      "id": "ecommerce",
+      "title": "Ecommerce",
+      "when": "online store, products, checkout, payments",
+      "pick": [
+        {
+          "when": "store SEO",
+          "skill": "claude-seo:seo-ecommerce"
+        },
+        {
+          "when": "product data",
+          "skill": "claude-seo:seo-schema"
+        },
+        {
+          "when": "more sales",
+          "skill": "rampstack-skills:cro-optimization"
+        },
+        {
+          "when": "product builder",
+          "skill": "rampstack-skills:product-configurator-design"
+        }
+      ],
+      "more": [
+        "rampstack-skills:comparison-tool-design",
+        "rampstack-skills:calculator-design",
+        "rampstack-skills:upgrade-flow-design",
+        "rampstack-skills:funnel-flow-architecture",
+        "rampstack-skills:email-sequences",
+        "rampstack-skills:vertical-site-conventions",
+        "rampstack-skills:evidence-based-reviews"
+      ],
+      "search": [
+        "ecommerce",
+        "shopify",
+        "stripe",
+        "woocommerce",
+        "payments"
+      ]
+    },
+    {
+      "id": "graphic-design",
+      "title": "Graphic design and art",
+      "when": "posters, logos, banners, illustration, generative art",
+      "pick": [
+        {
+          "when": "poster or static art",
+          "skill": "canvas-design"
+        },
+        {
+          "when": "generative art",
+          "skill": "algorithmic-art"
+        },
+        {
+          "when": "banner or social image",
+          "skill": "ui-ux-pro-max:banner-design"
+        },
+        {
+          "when": "logo",
+          "skill": "rampstack-skills:logo-design"
+        }
+      ],
+      "more": [
+        "theme-factory",
+        "slack-gif-creator",
+        "rampstack-skills:art-direction",
+        "rampstack-skills:creative-brief",
+        "rampstack-skills:creative-brief-selector",
+        "rampstack-skills:creative-direction",
+        "rampstack-skills:integration-orchestrator",
+        "rampstack-skills:media-asset-management"
+      ],
+      "search": [
+        "graphic design",
+        "figma",
+        "illustration",
+        "canva",
+        "adobe"
+      ]
+    },
+    {
+      "id": "image-generation",
+      "title": "AI image generation",
+      "when": "generating images with AI",
+      "use": [
+        "skill-router:find"
+      ],
+      "alt": [
+        {
+          "when": "site and social images",
+          "skill": "claude-seo:seo-image-gen"
+        },
+        {
+          "when": "image SEO",
+          "skill": "claude-seo:seo-images"
+        }
+      ],
+      "note": "nothing installed makes images by itself, so look for a generator first",
+      "search": [
+        "image generation",
+        "text to image",
+        "stable diffusion",
+        "flux",
+        "replicate",
+        "runway"
+      ]
+    },
+    {
+      "id": "brand",
+      "title": "Brand",
+      "when": "brand, identity, voice",
+      "pick": [
+        {
+          "when": "apply the brand",
+          "skill": "brand-guidelines"
+        },
+        {
+          "when": "new identity",
+          "skill": "rampstack-skills:brand-identity"
+        },
+        {
+          "when": "voice",
+          "skill": "rampstack-skills:brand-voice"
+        }
+      ],
+      "more": [
+        "ui-ux-pro-max:brand",
+        "rampstack-skills:brand-archetype-system",
+        "rampstack-skills:brand-discovery",
+        "rampstack-skills:brand-ideation",
+        "rampstack-skills:brand-style-guide"
+      ],
+      "search": [
+        "brand",
+        "brand guidelines"
+      ]
+    },
+    {
+      "id": "marketing",
+      "title": "Marketing and growth",
+      "when": "ads, landing copy, email, analytics, experiments",
+      "pick": [
+        {
+          "when": "landing page copy",
+          "skill": "rampstack-skills:landing-page-copy"
+        },
+        {
+          "when": "email",
+          "skill": "rampstack-skills:email-sequences"
+        },
+        {
+          "when": "ads",
+          "skill": "rampstack-skills:paid-media-strategy"
+        },
+        {
+          "when": "A/B test",
+          "skill": "rampstack-skills:experiment-design"
+        }
+      ],
+      "more": [
+        "rampstack-skills:ads-creative-development",
+        "rampstack-skills:ads-performance-analytics",
+        "rampstack-skills:analytics-strategy",
+        "rampstack-skills:product-analytics-setup",
+        "rampstack-skills:email-deliverability",
+        "rampstack-skills:lead-magnet-design",
+        "rampstack-skills:content-distribution",
+        "rampstack-skills:experimentation-analytics",
+        "rampstack-skills:experimentation-platform-orchestrator",
+        "rampstack-skills:data-warehouse-experimentation",
+        "spartan:outreach"
+      ],
+      "search": [
+        "marketing",
+        "google ads",
+        "meta ads",
+        "analytics",
+        "mailchimp"
+      ]
+    },
+    {
+      "id": "content",
+      "title": "Writing and content",
+      "when": "articles, social posts, content plans",
+      "pick": [
+        {
+          "when": "article or guide",
+          "skill": "article-writing"
+        },
+        {
+          "when": "social posts",
+          "skill": "content-engine"
+        },
+        {
+          "when": "check the prose",
+          "skill": "writing-guidelines"
+        }
+      ],
+      "more": [
+        "rampstack-skills:content-and-copy",
+        "rampstack-skills:content-brief-authoring",
+        "rampstack-skills:content-migration",
+        "rampstack-skills:content-refresh-system",
+        "rampstack-skills:content-repurposing",
+        "rampstack-skills:content-strategy",
+        "rampstack-skills:editorial-qa",
+        "rampstack-skills:long-form-content-frameworks",
+        "rampstack-skills:ai-content-collaboration",
+        "spartan:content",
+        "spartan:write"
+      ],
+      "search": [
+        "content writing",
+        "social media",
+        "cms"
+      ]
+    },
+    {
+      "id": "product",
+      "title": "Product management",
+      "when": "specs, roadmaps, tickets, launches",
+      "pick": [
+        {
+          "when": "spec",
+          "skill": "rampstack-skills:pm-spec-writing"
+        },
+        {
+          "when": "roadmap",
+          "skill": "rampstack-skills:roadmap-planning"
+        },
+        {
+          "when": "tickets",
+          "skill": "rampstack-skills:ticket-authoring"
+        },
+        {
+          "when": "launch",
+          "skill": "rampstack-skills:feature-launch-playbook"
+        }
+      ],
+      "more": [
+        "rampstack-skills:okr-design",
+        "rampstack-skills:sprint-operations",
+        "rampstack-skills:stakeholder-communication",
+        "rampstack-skills:beta-program-management",
+        "rampstack-skills:vendor-evaluation",
+        "rampstack-skills:team-onboarding-playbook",
+        "web-to-prd",
+        "spartan:web-to-prd",
+        "spartan:daily",
+        "spartan"
+      ],
+      "search": [
+        "project management",
+        "linear",
+        "jira",
+        "notion"
+      ]
+    },
+    {
+      "id": "startup",
+      "title": "Startups and fundraising",
+      "when": "startup ideas, validation, pitch, investors",
+      "pick": [
+        {
+          "when": "new ideas",
+          "skill": "brainstorm"
+        },
+        {
+          "when": "test an idea",
+          "skill": "idea-validation"
+        },
+        {
+          "when": "market size and rivals",
+          "skill": "market-research"
+        },
+        {
+          "when": "deck",
+          "skill": "investor-materials"
+        }
+      ],
+      "more": [
+        "startup-pipeline",
+        "competitive-teardown",
+        "investor-outreach",
+        "spartan:startup",
+        "spartan:brainstorm",
+        "spartan:validate",
+        "spartan:kickoff",
+        "spartan:deep-dive",
+        "spartan:lean-canvas",
+        "spartan:pitch",
+        "spartan:fundraise",
+        "spartan:teardown"
+      ],
+      "search": [
+        "startup",
+        "market research",
+        "crunchbase"
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Research",
+      "when": "researching a question",
+      "pick": [
+        {
+          "when": "a question about a codebase or library",
+          "skill": "mattpocock-skills:research"
+        },
+        {
+          "when": "long report with sources",
+          "skill": "deep-research"
+        }
+      ],
+      "more": [
+        "anthropic-skills:deep-research",
+        "claude-obsidian:autoresearch",
+        "claude-obsidian:defuddle",
+        "claude-obsidian:think",
+        "rampstack-skills:oss-contribution-research"
+      ],
+      "search": [
+        "web search",
+        "research",
+        "exa",
+        "perplexity",
+        "tavily"
+      ]
+    },
+    {
+      "id": "docs-office",
+      "title": "Documents, slides and spreadsheets",
+      "when": "Word, PDF, slides, spreadsheets, charts, internal docs",
+      "pick": [
+        {
+          "when": "Word",
+          "skill": "docx"
+        },
+        {
+          "when": "PDF",
+          "skill": "pdf"
+        },
+        {
+          "when": "slides",
+          "skill": "pptx"
+        },
+        {
+          "when": "spreadsheet",
+          "skill": "xlsx"
+        },
+        {
+          "when": "a chart",
+          "skill": "dataviz"
+        }
+      ],
+      "more": [
+        "doc-coauthoring",
+        "internal-comms",
+        "slides",
+        "ui-ux-pro-max:slides",
+        "anthropic-skills:docx",
+        "anthropic-skills:pdf",
+        "anthropic-skills:pptx",
+        "anthropic-skills:xlsx",
+        "anthropic-skills:docs",
+        "anthropic-skills:google-workspace",
+        "claude-mem:wowerpoint",
+        "rampstack-skills:documentation-strategy",
+        "spartan:magic-doc"
+      ],
+      "search": [
+        "pdf",
+        "excel",
+        "google docs",
+        "google sheets",
+        "powerpoint"
+      ]
+    },
+    {
+      "id": "wiki-memory",
+      "title": "Notes, wiki and memory",
+      "when": "Obsidian, wiki, notes, project memory",
+      "pick": [
+        {
+          "when": "wiki question",
+          "skill": "claude-obsidian:wiki-query"
+        },
+        {
+          "when": "add a source",
+          "skill": "claude-obsidian:wiki-ingest"
+        },
+        {
+          "when": "save this chat",
+          "skill": "claude-obsidian:save"
+        },
+        {
+          "when": "search past sessions",
+          "skill": "claude-mem:mem-search"
+        }
+      ],
+      "more": [
+        "claude-obsidian:wiki",
+        "claude-obsidian:wiki-cli",
+        "claude-obsidian:wiki-fold",
+        "claude-obsidian:wiki-lint",
+        "claude-obsidian:wiki-mode",
+        "claude-obsidian:wiki-retrieve",
+        "claude-obsidian:canvas",
+        "claude-obsidian:obsidian-bases",
+        "claude-obsidian:obsidian-markdown",
+        "claude-mem:knowledge-agent",
+        "claude-mem:timeline-report",
+        "claude-mem:weekly-digests",
+        "spartan:memory-consolidate"
+      ],
+      "search": [
+        "obsidian",
+        "notion",
+        "knowledge base",
+        "memory"
+      ]
+    },
+    {
+      "id": "reverse-engineering",
+      "title": "Reverse engineering",
+      "when": "binaries, decompiling, file formats, protocols",
+      "use": [
+        "reverse-engineer-anything"
+      ],
+      "alt": [
+        {
+          "when": "a website's private API",
+          "skill": "reverse-api-engineer",
+          "how": "instead"
+        },
+        {
+          "when": "changing REA itself",
+          "skill": "rea-tool-design"
+        }
+      ],
+      "note": "the rea MCP tools do the analysis when they are connected",
+      "more": [
+        "rea-changelog-update"
+      ],
+      "search": [
+        "reverse engineering",
+        "ghidra",
+        "ida pro",
+        "binary analysis",
+        "decompiler",
+        "frida"
+      ]
+    },
+    {
+      "id": "trading",
+      "title": "Trading and markets",
+      "when": "stocks, charts, trade plans, market data",
+      "pick": [
+        {
+          "when": "find setups",
+          "skill": "trader-scanner"
+        },
+        {
+          "when": "a company's numbers",
+          "skill": "trader-analyst"
+        },
+        {
+          "when": "time an entry",
+          "skill": "trader-entry"
+        },
+        {
+          "when": "plan the exit",
+          "skill": "trader-exit"
+        },
+        {
+          "when": "check the limits",
+          "skill": "trader-risk"
+        }
+      ],
+      "note": "only when the user asks; never place an order from a route, and no personal investment advice",
+      "more": [
+        "trader-alerts",
+        "trader-budget",
+        "trader-news",
+        "trader-pelosi",
+        "trader-timemachine"
+      ],
+      "search": [
+        "trading",
+        "market data",
+        "alpaca",
+        "backtesting",
+        "technical analysis",
+        "quant"
+      ]
+    },
+    {
+      "id": "automation",
+      "title": "Automation and desktop control",
+      "when": "driving desktop apps or a browser, repeating or scheduled work",
+      "pick": [
+        {
+          "when": "a desktop app",
+          "skill": "agent-desktop"
+        },
+        {
+          "when": "the app's browser",
+          "skill": "anthropic-skills:built-in-browser"
+        },
+        {
+          "when": "the user's Chrome",
+          "skill": "anthropic-skills:chrome-browser"
+        },
+        {
+          "when": "repeat on a timer",
+          "skill": "loop"
+        },
+        {
+          "when": "run on a schedule",
+          "skill": "schedule"
+        }
+      ],
+      "more": [
+        "anthropic-skills:computer-use",
+        "anthropic-skills:morning",
+        "batch",
+        "mattpocock-skills:wizard"
+      ],
+      "search": [
+        "automation",
+        "browser automation",
+        "zapier",
+        "n8n",
+        "apple shortcuts"
+      ]
+    }
+  ],
+  "explicitOnly": {
+    "trader-broker": "sends real orders to a broker",
+    "deploy-to-vercel": "publishes a site",
+    "planetscale-autonomous-execution-mode": "changes production databases",
+    "context-mode:ctx-upgrade": "changes the install; the updater covers it",
+    "claude-mem:release": "publishes a release",
+    "claude-mem:build-and-release": "publishes a release"
+  },
+  "notRouted": {
+    "design": "only for the LocusQ project; the design plugin is design:*",
+    "frontend-design": "same as frontend-design:frontend-design",
+    "find-skills": "installs by itself with -y; skill-router:find replaces it",
+    "superpowers:using-superpowers": "its own hook already loads it",
+    "debug": "built-in, for Claude Code's own problems",
+    "example-skills:algorithmic-art": "same as algorithmic-art",
+    "example-skills:brand-guidelines": "same as brand-guidelines",
+    "example-skills:canvas-design": "same as canvas-design",
+    "example-skills:doc-coauthoring": "same as doc-coauthoring",
+    "example-skills:frontend-design": "same as frontend-design:frontend-design",
+    "example-skills:internal-comms": "same as internal-comms",
+    "example-skills:mcp-builder": "same as mcp-builder",
+    "example-skills:skill-creator": "same as skill-creator",
+    "example-skills:slack-gif-creator": "same as slack-gif-creator",
+    "example-skills:theme-factory": "same as theme-factory",
+    "example-skills:web-artifacts-builder": "same as web-artifacts-builder",
+    "example-skills:webapp-testing": "same as webapp-testing",
+    "i-have-adhd:i-have-adhd": "only the user can type it",
+    "mattpocock-skills:ask-matt": "only the user can type it",
+    "mattpocock-skills:grill-me": "only the user can type it",
+    "mattpocock-skills:grill-with-docs": "only the user can type it",
+    "mattpocock-skills:handoff": "only the user can type it",
+    "mattpocock-skills:implement": "only the user can type it",
+    "mattpocock-skills:improve-codebase-architecture": "only the user can type it",
+    "mattpocock-skills:setup-matt-pocock-skills": "only the user can type it",
+    "mattpocock-skills:teach": "only the user can type it",
+    "mattpocock-skills:to-spec": "only the user can type it",
+    "mattpocock-skills:to-tickets": "only the user can type it",
+    "mattpocock-skills:triage": "only the user can type it",
+    "mattpocock-skills:wayfinder": "only the user can type it",
+    "planetscale-safe-orchestrator": "only the user can type it",
+    "to-spec": "only the user can type it",
+    "superpowers:diagnosing-superpowers": "only when asked why a superpowers session went wrong",
+    "mattpocock-skills:implement-spec": "follows to-spec and to-tickets, which are not routed either",
+    "mattpocock-skills:retro": "only when asked, after a session",
+    "mattpocock-skills:to-questionnaire": "only when asked",
+    "mattpocock-skills:wait-what": "a command the user types",
+    "claude-mem:agent-cost-report": "a report, only when asked",
+    "claude-mem:backup-setup": "memory backups, only when asked",
+    "claude-mem:build": "a command the user types; make-plan and do are routed",
+    "claude-mem:ccs-align": "for claude-mem's own team",
+    "claude-mem:childhood": "follows a release, which is explicit-only",
+    "claude-mem:mode-creator": "claude-mem's own setup, only when asked",
+    "claude-mem:owner-goals": "a report, only when asked",
+    "claude-mem:request-progress": "a report, only when asked",
+    "claude-mem:screenpipe": "needs Screenpipe running, only when asked"
+  }
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Skill Router logo: one path picked out of three, white on blue">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#5AA9FF"/>
+      <stop offset="0.55" stop-color="#2F6FE0"/>
+      <stop offset="1" stop-color="#1B3C9A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.42" cy="0.52" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="229" fill="url(#bg)"/>
+  <rect width="1024" height="1024" rx="229" fill="url(#glow)"/>
+  <g opacity="0.4" fill="#FFFFFF">
+    <path d="M300 512 C 500 512 520 300 720 300" fill="none" stroke="#FFFFFF" stroke-width="52" stroke-linecap="round"/>
+    <circle cx="756" cy="300" r="48"/>
+  </g>
+  <g opacity="0.4" fill="#FFFFFF">
+    <path d="M300 512 C 500 512 520 724 720 724" fill="none" stroke="#FFFFFF" stroke-width="52" stroke-linecap="round"/>
+    <circle cx="756" cy="724" r="48"/>
+  </g>
+  <g fill="none" stroke="#FFFFFF" stroke-width="52" stroke-linecap="round">
+    <path d="M300 512 L 712 512"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="272" cy="512" r="66"/>
+    <circle cx="768" cy="512" r="74"/>
+  </g>
+</svg>

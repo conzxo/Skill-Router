@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <b>A Claude Code plugin that picks the right few skills for each task, from the very first prompt.</b>
+  <b>Utilizes your skills automatically to improve the quality of your work</b>
 </p>
 
 <p align="center">

@@ -103,3 +103,6 @@ installed, `skill-router:find` can suggest some.
 
 **Can I turn the updates off?** `node bin/update.mjs --off`, or set `SKILL_ROUTER_NO_UPDATE=1`.
 
+## License
+
+MIT

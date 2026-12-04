@@ -13,6 +13,7 @@
 </p>
 
 <p align="center">
+  [![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](LICENSE)
   <img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT">(LICENSE)
   <img src="https://img.shields.io/badge/Claude%20Code-plugin-2F6FE0" alt="Claude Code plugin">
   <img src="https://img.shields.io/badge/dependencies-none-1B3C9A" alt="No dependencies">

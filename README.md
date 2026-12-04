@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <b>Utilizes your skills automatically to improve the quality of your work</b>
+  <b>Utilizes your skills automatically to improve the quality of your work.</b>
 </p>
 
 <p align="center">
